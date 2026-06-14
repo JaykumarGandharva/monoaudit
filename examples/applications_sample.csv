@@ -1,0 +1,9 @@
+applicant_id,position_id,selected,group
+a1,finance,1,A
+a2,finance,0,B
+a3,finance,1,A
+a4,finance,0,B
+a5,warehouse,1,B
+a6,warehouse,0,A
+a1,warehouse,1,A
+a2,warehouse,1,B

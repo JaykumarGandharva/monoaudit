@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "monoaudit"
+version = "0.1.0"
+description = "Disaggregated, monoculture-aware hiring-audit toolkit: per-position adverse impact, systemic rejection vs independence, and proxy-leakage detection."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Jaykumar Gandharva" }]
+keywords = ["algorithmic-fairness", "hiring", "bias-audit", "algorithmic-monoculture", "disparate-impact"]
+dependencies = []  # core is standard-library only by design
+
+[project.optional-dependencies]
+sklearn = ["scikit-learn>=1.3"]   # optional richer proxy models
+dev = ["pytest>=7", "ruff>=0.5"]
+
+[project.scripts]
+monoaudit = "monoaudit.cli.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
